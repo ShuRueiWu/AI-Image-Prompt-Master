@@ -3298,5 +3298,15 @@
     "generated_at": "2026-10-06T08:00:20.524Z",
     "status": "ok",
     "watermark": false
+  },
+  "📸 攝影、電影與寫真 (Photography & Portraits)/minimal_hand_drawn_paper_illustration": {
+    "original": "preset-originals/codex/minimal_hand_drawn_paper_illustration-c18f74ac.png",
+    "width": 1086,
+    "height": 1448,
+    "bytes": 2415251,
+    "prompt_sha256": "25cf995366b50b6824c31017ec8ed8923a55ef188ebae95fe7688a1c2215a856",
+    "generated_at": "2026-10-28T14:55:41.094Z",
+    "status": "ok",
+    "watermark": false
   }
 }
