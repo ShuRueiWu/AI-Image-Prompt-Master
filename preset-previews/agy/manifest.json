@@ -503,9 +503,9 @@
     "original": "preset-originals/agy/風格示範_相機與鏡頭_(Camera_&_Gear)__style_example_2_19.jpg",
     "width": 1200,
     "height": 896,
-    "bytes": 1068488,
+    "bytes": 988910,
     "prompt_sha256": "6db6313805da22dc7af3bb983aa0ffc23394c706a8039da05817ab3348980dca",
-    "generated_at": "2026-10-03T05:24:26.850922+00:00",
+    "generated_at": "2026-11-28T20:04:34.132314+00:00",
     "status": "ok",
     "watermark": false
   },
